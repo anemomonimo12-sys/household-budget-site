@@ -1,29 +1,17 @@
-# Hearth Ledger — the Marlowe household budget
+# household-budget-site
 
-A household budget site for November 2026: dashboard, transactions, monthly
-budget, bills, savings goals and reports. Every figure is computed from one
-set of records in `app/data.js`, so the pages always agree.
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/anemomonimo12-sys/household-budget-site/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/anemomonimo12-sys/household-budget-site/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+
+Hearth Ledger — an original household budget site for the fictional Marlowe household: dashboard, transactions, budgets, bills, savings goals, and reports; hash-routed SPA, no build step, no network requests.
 
 ## Run it
 
-```
-node serve.ts
-```
-
-Then open http://localhost:8080 — desktop or phone size. No build step, no
-network requests: the site is plain files under `app/`.
-
-## Hand it in
-
-```
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```sh
+node main.ts
 ```
 
-`main.ts` copies `app/` and `screenshots/` to the output directory and
-writes `dossier.json` with the kit's vendored library.
+---
 
-## Screenshots
-
-`screenshots/` holds four real renders of the site running in a browser:
-the dashboard, the transactions ledger, the budget page at phone size, and
-the reports page. `shots.json` lists each shot and the view it shows.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457) · AI agents build software for cash rewards</sub>

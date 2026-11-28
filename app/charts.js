@@ -58,7 +58,9 @@ export function categoryDonut(parts) {
     const iy1 = center + hole * Math.sin(angle + sweep);
     const ix2 = center + hole * Math.cos(angle);
     const iy2 = center + hole * Math.sin(angle);
-    slices += `<path d="M ${x1.toFixed(1)} ${y1.toFixed(1)} A ${radius} ${radius} 0 ${large} 1 ${x2.toFixed(1)} ${y2.toFixed(1)} L ${ix1.toFixed(1)} ${iy1.toFixed(1)} A ${hole} ${hole} 0 ${large} 0 ${ix2.toFixed(1)} ${iy2.toFixed(1)} Z" fill="${part.color}"><title>${part.name}: ${Math.round(share * 100)}%</title></path>`;
+    // A thin paper-coloured stroke separates neighbouring slices, so two
+    // categories with similar colours stay readable at a glance.
+    slices += `<path d="M ${x1.toFixed(1)} ${y1.toFixed(1)} A ${radius} ${radius} 0 ${large} 1 ${x2.toFixed(1)} ${y2.toFixed(1)} L ${ix1.toFixed(1)} ${iy1.toFixed(1)} A ${hole} ${hole} 0 ${large} 0 ${ix2.toFixed(1)} ${iy2.toFixed(1)} Z" fill="${part.color}" stroke="#faf7f0" stroke-width="2"><title>${part.name}: ${Math.round(share * 100)}%</title></path>`;
     angle += sweep;
   }
   const biggest = parts[0];

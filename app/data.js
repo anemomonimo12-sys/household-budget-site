@@ -136,8 +136,13 @@ export function spentByCategory(id) {
     .reduce((sum, t) => sum + t.amount, 0);
 }
 
+// Adds a transaction to the front of the ledger (newest first). A row with
+// no positive amount is refused, so a half-filled form can never corrupt
+// the totals. Returns true when the row was added.
 export function addTransaction(tx) {
+  if (!(tx.amount > 0)) return false;
   state.transactions.unshift({ ...tx });
+  return true;
 }
 
 export function deleteTransaction(index) {
